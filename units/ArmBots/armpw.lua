@@ -1,7 +1,7 @@
 return {
 	armpw = {
 		buildpic = "ARMPW.DDS",
-		buildtime = 1650,
+		buildtime = 1700,
 		canmove = true,
 		collisionvolumeoffsets = "0 -1 0",
 		collisionvolumescales = "22 30 22",
@@ -16,7 +16,7 @@ return {
 		maxdec = 0.69,
 		maxslope = 17,
 		maxwaterdepth = 12,
-		metalcost = 54,
+		metalcost = 55,
 		movementclass = "BOT2",
 		nochasecategory = "VTOL",
 		objectname = "Units/ARMPW.s3o",
@@ -122,7 +122,7 @@ return {
 				size = 1.75,
 				soundhitwet = "splshbig",
 				soundstart = "flashemg",
-				sprayangle = 1180,
+				sprayangle = 900,
 				tolerance = 5000,
 				turret = true,
 				weapontimer = 0.1,

@@ -1,13 +1,13 @@
 return {
 	corthud = {
 		buildpic = "CORTHUD.DDS",
-		buildtime = 2100,
+		buildtime = 2200,
 		canmove = true,
 		collisionvolumeoffsets = "0 0 0",
 		collisionvolumescales = "29 32 29",
 		collisionvolumetype = "CylY",
 		corpse = "DEAD",
-		energycost = 1150,
+		energycost = 1200,
 		explodeas = "smallExplosionGeneric",
 		footprintx = 2,
 		footprintz = 2,
